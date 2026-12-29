@@ -1,7 +1,7 @@
 # 單字大挑戰 Vocab Quiz
 
 > 115 高階程式語言實習 期末專題　電子一乙　第 11 組
-> YouTube 影片：（上傳後貼連結）
+> YouTube 影片：https://youtu.be/e-4AnjjvkqY?si=Anip8y4QX5N8-ue7
 
 一個在終端機執行的 **英文單字測驗程式**，用 C 語言撰寫。
 可以做選擇題、拼字題，答錯的字會自動記到「錯題本」，每次成績存進 SQLite 資料庫並顯示排行榜。
