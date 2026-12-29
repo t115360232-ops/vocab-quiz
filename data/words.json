@@ -1,0 +1,164 @@
+{
+	"words": [
+		{
+			"en": "airport",
+			"zh": "機場"
+		},
+		{
+			"en": "answer",
+			"zh": "答案"
+		},
+		{
+			"en": "apple",
+			"zh": "蘋果"
+		},
+		{
+			"en": "array",
+			"zh": "陣列"
+		},
+		{
+			"en": "banana",
+			"zh": "香蕉"
+		},
+		{
+			"en": "breakfast",
+			"zh": "早餐"
+		},
+		{
+			"en": "computer",
+			"zh": "電腦"
+		},
+		{
+			"en": "database",
+			"zh": "資料庫"
+		},
+		{
+			"en": "dictionary",
+			"zh": "字典"
+		},
+		{
+			"en": "elephant",
+			"zh": "大象"
+		},
+		{
+			"en": "family",
+			"zh": "家人"
+		},
+		{
+			"en": "festival",
+			"zh": "節日"
+		},
+		{
+			"en": "friend",
+			"zh": "朋友"
+		},
+		{
+			"en": "function",
+			"zh": "函式"
+		},
+		{
+			"en": "future",
+			"zh": "未來"
+		},
+		{
+			"en": "holiday",
+			"zh": "假日"
+		},
+		{
+			"en": "hospital",
+			"zh": "醫院"
+		},
+		{
+			"en": "journey",
+			"zh": "旅程"
+		},
+		{
+			"en": "keyboard",
+			"zh": "鍵盤"
+		},
+		{
+			"en": "kitchen",
+			"zh": "廚房"
+		},
+		{
+			"en": "library",
+			"zh": "圖書館"
+		},
+		{
+			"en": "memory",
+			"zh": "記憶"
+		},
+		{
+			"en": "mountain",
+			"zh": "山"
+		},
+		{
+			"en": "museum",
+			"zh": "博物館"
+		},
+		{
+			"en": "network",
+			"zh": "網路"
+		},
+		{
+			"en": "ocean",
+			"zh": "海洋"
+		},
+		{
+			"en": "pointer",
+			"zh": "指標"
+		},
+		{
+			"en": "practice",
+			"zh": "練習"
+		},
+		{
+			"en": "program",
+			"zh": "程式"
+		},
+		{
+			"en": "promise",
+			"zh": "承諾"
+		},
+		{
+			"en": "question",
+			"zh": "問題"
+		},
+		{
+			"en": "recursion",
+			"zh": "遞迴"
+		},
+		{
+			"en": "software",
+			"zh": "軟體"
+		},
+		{
+			"en": "student",
+			"zh": "學生"
+		},
+		{
+			"en": "success",
+			"zh": "成功"
+		},
+		{
+			"en": "teacher",
+			"zh": "老師"
+		},
+		{
+			"en": "umbrella",
+			"zh": "雨傘"
+		},
+		{
+			"en": "variable",
+			"zh": "變數"
+		},
+		{
+			"en": "village",
+			"zh": "村莊"
+		},
+		{
+			"en": "weather",
+			"zh": "天氣"
+		}
+	]
+}

@@ -1,0 +1,31 @@
+flowchart TB
+    subgraph 使用者介面
+        MAIN["main.c<br/>主選單 do-while + switch"]
+    end
+    subgraph 功能模組
+        QUIZ["quiz.c / quiz.h<br/>出題、判斷對錯、錯題本"]
+        WJ["word_json.c / word_json.h<br/>單字庫讀寫"]
+        DB["score_db.c / score_db.h<br/>成績儲存與排行榜"]
+    end
+    subgraph 自訂函式庫
+        LIB["quizlib.c / quizlib.h<br/>Word 結構、彩色輸出、輸入防呆<br/>洗牌、遞迴排序、遞迴搜尋"]
+    end
+    subgraph 課外函式庫
+        CJ["cJSON<br/>lib/cjson"]
+        SQ["SQLite<br/>lib/sqlite"]
+    end
+    subgraph 資料檔案
+        F1[("data/words.json<br/>單字庫")]
+        F2[("data/wrong_words.txt<br/>錯題本")]
+        F3[("data/scores.db<br/>成績資料庫")]
+    end
+    MAIN --> QUIZ
+    MAIN --> WJ
+    MAIN --> DB
+    MAIN --> LIB
+    QUIZ --> LIB
+    WJ --> LIB
+    DB --> LIB
+    WJ --> CJ --> F1
+    DB --> SQ --> F3
+    QUIZ -- "fopen / fprintf / fgets" --> F2

@@ -1,0 +1,23 @@
+%%{init: {'gitGraph': {'mainBranchName': 'master'}}}%%
+gitGraph
+    commit id: "專案骨架 README"
+    branch feature-lib-json
+    branch feature-db-quiz
+    branch feature-main
+    checkout feature-lib-json
+    commit id: "quizlib 彩色輸出 輸入防呆"
+    commit id: "遞迴排序與搜尋"
+    commit id: "cJSON 讀寫單字庫"
+    checkout master
+    merge feature-lib-json id: "合併 lib-json"
+    checkout feature-db-quiz
+    commit id: "SQLite 成績與排行榜"
+    commit id: "選擇題 拼字題"
+    commit id: "錯題本讀寫檔"
+    checkout master
+    merge feature-db-quiz id: "合併 db-quiz"
+    checkout feature-main
+    commit id: "主選單 switch"
+    commit id: "Makefile build.bat"
+    checkout master
+    merge feature-main id: "合併 main v1.0"

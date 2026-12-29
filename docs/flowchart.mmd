@@ -1,0 +1,24 @@
+flowchart TD
+    A([開始]) --> B[console_init 設定中文與顏色<br/>srand 設定亂數種子]
+    B --> C[load_words 用 cJSON 讀取 words.json]
+    C --> D{讀取成功?}
+    D -- 否 --> X1[顯示錯誤訊息] --> Z([結束])
+    D -- 是 --> E[sort_words 遞迴快速排序]
+    E --> F[db_open 開啟 SQLite 資料庫]
+    F --> G[輸入玩家暱稱]
+    G --> H[顯示主選單]
+    H --> I[/read_int 讀取選項 0~6/]
+    I --> J{switch 選項}
+    J -- 1 選擇題 / 2 拼字 --> K[出題迴圈<br/>答錯寫入錯題本]
+    K --> K2[db_save_score 成績存入 SQLite]
+    J -- 3 錯題本 --> L[fgets 逐行讀取 wrong_words.txt]
+    J -- 4 查詢 --> M[search_word 遞迴二分搜尋]
+    J -- 5 新增 --> N[加入陣列 → 重新排序<br/>save_words 用 cJSON 存回]
+    J -- 6 成績 --> O[SQL 查詢歷史成績與排行榜]
+    K2 --> H
+    L --> H
+    M --> H
+    N --> H
+    O --> H
+    J -- 0 離開 --> P[db_close 關閉資料庫]
+    P --> Z
