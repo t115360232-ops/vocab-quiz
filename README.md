@@ -67,6 +67,6 @@ make
 
 | 角色 | 姓名 / 學號 | 負責 | Branch |
 |---|---|---|---|
-| 組長 | 謝芷瑜 / 115360230 | main.c 主選單、單字庫 words.json、README、Makefile、build.bat、合併分支 | feature-main |
+| 組長 | 謝芷瑜 / 115360232 | main.c 主選單、單字庫 words.json、README、Makefile、build.bat、合併分支 | feature-main |
 | 組員 | 凌瑞吉 / 115360251 | quizlib.c / .h 自訂函式庫、word_json.c / .h（cJSON） | feature-lib-json |
 | 組員 | 凌瑞亮 / 115360250 | score_db.c / .h（SQLite）、quiz.c / .h 測驗與錯題本 | feature-db-quiz |
